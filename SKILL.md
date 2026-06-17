@@ -1,3 +1,8 @@
+---
+name: git-workflow-strategy
+description: Git工作流策略 — GitFlow/Trunk-based/PR流程、冲突解决、团队协作规范
+---
+
 ## git-workflow-strategy
 
 Git工作流策略 — GitFlow/Trunk-based/PR流程、冲突解决、团队协作规范
